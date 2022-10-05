@@ -1,0 +1,105 @@
+
+## Introduction
+
+Firmware is low-level software that controls a device's circuit boards, or electronic **hardware**.  This must sometimes be updated on the REV Expansion Hub, including the one contained inside a REV Control Hub.
+
+Here are 5 methods:
+1. REV Hardware Client (RHC)
+2. Driver Station app
+3. Robot Controller (RC) app - on RC phone
+4. Manage page on computer
+5. Manage page on Driver Station device (DS phone or Driver Hub)
+** NEED TEXT **
+
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/FTC-Firmware-Updates/wiki#Introduction]]</i><p>
+
+<p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updates]]</i><p>
+
+## Method 1 - REV Hardware Client (RHC) - Windows computers only
+
+1. For REV Control Hub, apply 12V robot power.  For REV Expansion Hub, 12V power is optional.
+
+2. Plug the REV Hub directly into a computer running the REV Hardware Client, with a USB data cable (not charge-only).  The Expansion Hub's port is Mini USB (not micro).  On the Control Hub, use only the USB-C port, not its Mini USB port.
+
+<i>RHC version 1.4.3 has a known bug with firmware updating, will be fixed in the next version.</i>
+
+3. Click the hub's large icon/rectangle.  Under "Expansion/Control Hub Firmware", see the current/latest mismatch, if any (yellow oval, below).
+
+<p align="center">[[/Images/350 RHC-EH-firmware.png|350 RHC-EH-firmware]]
+
+Here's an example with Control Hub:
+
+<p align="center">[[/Images/400-RHC-EH-CH-firmware.png|400-RHC-EH-CH-firmware]]
+
+Confirm the Latest Version in the drop-down menu, then click the blue "Re-install" rectangle (green arrow, above).  This is done quickly, since you already downloaded the firmware file at the start of this tutorial.
+
+Done!  The Hub's firmware is now updated.
+
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/FTC-Firmware-Updates/wiki#Introduction]]</i><p>
+
+<p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updates]]</i><p>
+
+## Method 2 - Driver Station app
+
+This method applies to any DS app, running on a DS phone or a Driver Hub.
+
+1. For REV Control Hub, apply 12V robot power.  For REV Expansion Hub, connect directly to Robot Controller (RC) phone, open RC app, **and** apply 12V power.  The Expansion Hub being updated must be **plugged directly** into the RC phone, with no intermediate Control Hub or other (primary) Expansion Hub.  After updating you can return that Hub to its secondary position, if needed.
+
+2. Connect/pair the DS app to the RC device, from a DS phone or Driver Hub.  Select DS Settings, Advanced (Robot Controller) Settings, REV Hub Firmware Update.
+
+<p align="center">[[/Images/150-DS-firmware-double.png|150-DS-firmware-double]]
+
+Review the list of available Hub firmware, whether stored on the RC device and/or "bundled" in the app.
+
+3. If the latest does **not** appear on the list, you need to transfer the firmware file to the Robot Controller.  Using the file-transfer steps above for Control Hub or for RC phone, store the firmware file in the RC device's subfolder called FIRST/updates/Expansion Hub Firmware.  
+Then return to this list of available firmware.
+
+4. Now select the latest firmware version and touch "Update Hub Firmware" (green arrow, above).
+
+That's it!  The Hub's firmware is now updated.
+
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/FTC-Firmware-Updates/wiki#Introduction]]</i><p>
+
+<p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updates]]</i><p>
+
+## Method 3 - Robot Controller (RC) app - on RC phone
+
+This method is **exactly the same** as Method #2 immediately above, since the DS app was simply providing a portal or window to the RC app.
+
+<i>It's listed separately here, because it applies only to **Expansion Hub**, not Control Hub -- which doesn't use an RC phone.  In other words, users do not normally interface directly with the RC app on a Control Hub.</i>
+
+Again, the Expansion Hub must be plugged **directly** into an RC phone, with no intermediate (primary) Expansion Hub.  After updating you can return that Hub to its secondary position, if needed.
+
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/FTC-Firmware-Updates/wiki#Introduction]]</i><p>
+
+<p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updates]]</i><p>
+
+## Method 4 - Manage page on computer
+
+1. Connect the computer via Wi-Fi to the Control Hub or RC phone.  In the Chrome browser, open the FTC interface.
+
+2. Click on the Manage tab, scroll down to Update REV Hub Firmware.
+
+<p align="center">[[/Images/250-manage-firmware.png|250-manage-firmware]]
+
+See if the grey box (see green arrow, above) offers the latest firmware version, included or bundled with the RC app.
+
+3. If not, you need to transfer the firmware file to the Robot Controller.  Using the file-transfer steps above for Control Hub or for RC phone, store the firmware file in the RC device's subfolder called FIRST/updates/Expansion Hub Firmware.
+
+Then return to this list of available firmware.
+
+4. Now select the latest firmware version and click the Update box.
+
+That's it!  The Hub's firmware is now updated.
+
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/FTC-Firmware-Updates/wiki#Introduction]]</i><p>
+
+<p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updates]]</i><p>
+
+<i>Questions, comments and corrections to westsiderobotics@verizon.net</i>
+
+.
+<!-- 
+This text does not appear at the published wiki.
+
+-->
