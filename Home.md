@@ -19,7 +19,7 @@ To install, use the following steps on a **64-bit** PC or laptop running Windows
 
 1. Connect the computer to the internet, and download RHC [**here**](https://docs.revrobotics.com/rev-hardware-client/).  Just click the orange Download button and choose your computer's Downloads folder to store the file.
 
-010 image
+<p align="center">[[/Images/010-download.png|010-download]]
 
 2. See the downloaded file shown at lower left (green arrow).  Click that filename to begin installing the RHC app; then follow the prompts.  When that's complete, the RHC icon will appear on your computer's desktop.
 
@@ -31,7 +31,7 @@ To install, use the following steps on a **64-bit** PC or laptop running Windows
 
 Click on the Downloads tab (top left).  Under "Available Files" is a list of software for FTC and other software for a different program called FRC.
 
-020 image
+<p align="center">[[/Images/020-RHC-available-files.png|020-RHC-available-files]]
 
 Click the orange Download button, only for the 5 FTC items (yellow rectangles).  This may take a few minutes; the OS files are large.
 
@@ -49,3 +49,17 @@ That's all for now!  You will use these files later, when updating various FTC d
 - Operating System: [**REV Control Hub OS**]()
 - Operating System: [**REV Driver Hub OS**]()
 - [**Software tools**](): REV Hardware Client, Software Manager
+
+
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Updating-FTC-Software]]</i><p>
+
+<i>Questions, comments and corrections to westsiderobotics@verizon.net</i>
+
+.
+<!-- 
+This text does not appear at the published wiki.
+
+-->
+
+
+
