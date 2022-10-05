@@ -43,6 +43,8 @@ That's all for now!  You will use these files later, when updating various FTC d
 
 <i>Full info about the RHC is [**here**](https://docs.revrobotics.com/rev-hardware-client/) at REV Robotics' excellent documentation site.</i>
 
+## Links to Updates
+
 - Driver Station: [**DS app**]()
 - Robot Controller: [**RC app**]()
 - REV Control Hub and REV Expansion Hub [**firmware**]()
