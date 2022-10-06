@@ -10,7 +10,7 @@ Here are 5 methods:
 4. Manage page on computer
 5. Manage page on Driver Station device (DS phone or Driver Hub)
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-FTC-Firmware#Introduction]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-Hub-Firmware#Introduction]]</i><p>
 
 <p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updates]]</i><p>
 
@@ -34,7 +34,7 @@ Confirm the Latest Version in the drop-down menu, then click the blue "Re-instal
 
 Done!  The Hub's firmware is now updated.
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-FTC-Firmware#Introduction]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-Hub-Firmware#Introduction]]</i><p>
 
 <p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updates]]</i><p>
 
@@ -58,7 +58,7 @@ Then return to this list of available firmware.
 
 That's it!  The Hub's firmware is now updated.
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-FTC-Firmware#Introduction]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-Hub-Firmware#Introduction]]</i><p>
 
 <p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updates]]</i><p>
 
@@ -70,7 +70,7 @@ This method is **exactly the same** as Method #2 immediately above, since the DS
 
 Again, the Expansion Hub must be plugged **directly** into an RC phone, with no intermediate (primary) Expansion Hub.  After updating you can return that Hub to its secondary position, if needed.
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-FTC-Firmware#Introduction]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-Hub-Firmware#Introduction]]</i><p>
 
 <p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updates]]</i><p>
 
@@ -92,7 +92,7 @@ Then return to this list of available firmware.
 
 That's it!  The Hub's firmware is now updated.
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-FTC-Firmware#Introduction]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-Hub-Firmware#Introduction]]</i><p>
 
 <p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updates]]</i><p>
 
@@ -118,7 +118,7 @@ Then return to this list of available firmware.
 
 That's it!  The Hub's firmware is now updated.
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-FTC-Firmware#Introduction]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-Hub-Firmware#Introduction]]</i><p>
 
 <p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updates]]</i><p>
 
