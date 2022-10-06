@@ -9,7 +9,6 @@ Here are 5 methods:
 3. Robot Controller (RC) app - on RC phone
 4. Manage page on computer
 5. Manage page on Driver Station device (DS phone or Driver Hub)
-** NEED TEXT **
 
 <p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-FTC-Firmware#Introduction]]</i><p>
 
@@ -51,7 +50,8 @@ This method applies to any DS app, running on a DS phone or a Driver Hub.
 
 Review the list of available Hub firmware, whether stored on the RC device and/or "bundled" in the app.
 
-3. If the latest does **not** appear on the list, you need to transfer the firmware file to the Robot Controller.  Using the file-transfer steps above for Control Hub or for RC phone, store the firmware file in the RC device's subfolder called FIRST/updates/Expansion Hub Firmware.  
+3. If the latest does **not** appear on the list, you need to transfer the firmware file to the Robot Controller.  Use a USB data cable (not a charge-only cable) to store the firmware file in the RC device's subfolder called FIRST/updates/Expansion Hub Firmware.
+ 
 Then return to this list of available firmware.
 
 4. Now select the latest firmware version and touch "Update Hub Firmware" (green arrow, above).
@@ -84,11 +84,37 @@ Again, the Expansion Hub must be plugged **directly** into an RC phone, with no 
 
 See if the grey box (see green arrow, above) offers the latest firmware version, included or bundled with the RC app.
 
-3. If not, you need to transfer the firmware file to the Robot Controller.  Using the file-transfer steps above for Control Hub or for RC phone, store the firmware file in the RC device's subfolder called FIRST/updates/Expansion Hub Firmware.
+3. If not, you need to transfer the firmware file to the Robot Controller.  Use a USB data cable (not a charge-only cable) to store the firmware file in the RC device's subfolder called FIRST/updates/Expansion Hub Firmware.
 
 Then return to this list of available firmware.
 
 4. Now select the latest firmware version and click the Update box.
+
+That's it!  The Hub's firmware is now updated.
+
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-FTC-Firmware#Introduction]]</i><p>
+
+<p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updates]]</i><p>
+
+## Method 5 - Manage page on Driver Station device - DS phone or Driver Hub
+
+1. Connect the DS app to the Control Hub or RC phone, from the DS app's Settings menu (never with the Android device Wi-Fi settings).
+
+2. From the DS app's menu, select "Program and Manage". Then touch the 3 bars at top right, and select "Manage".
+
+This is the same Manage page that appears in a laptop browser. So the following instructions are similar to Method 4 above.
+
+3. Scroll down to Update REV Hub Firmware.
+
+<p align="center">[[/Images/270-manage-firmware-DS-CH-landscape.png|270-manage-firmware-DS-CH-landscape]]
+
+See if the grey box (see green arrow, above) offers the latest firmware version, included or bundled with the DS app.
+
+3. If not, you need to transfer the firmware file to the **Driver Station device**.  Use a USB data cable (not a charge-only cable) to store the firmware file in the DS device's subfolder called FIRST/updates/Expansion Hub Firmware.
+
+Then return to this list of available firmware.
+
+4. Now select the latest firmware version and click the Update box (second green arrow, above).
 
 That's it!  The Hub's firmware is now updated.
 
