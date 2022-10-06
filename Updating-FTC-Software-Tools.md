@@ -10,7 +10,7 @@ Sometimes the FTC software management tools **themselves** need updating.  This 
 
  2. Click the "About" tab, then click "Check for Updates" (green arrow, above).  If a new version is available, click to update.
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-Software-Tools/wiki#Introduction]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-FTC-Software-Tools#Introduction]]</i><p>
 
 <p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updates]]</i><p>
 
@@ -30,7 +30,7 @@ The REV Driver Hub has a built-in app called the Software Manager, which can aut
 
 5. When all is complete, "Forget" the Wi-Fi network used for internet access.  Now the Driver Hub is ready for regular FTC use.
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-Software-Tools/wiki#Introduction]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-FTC-Software-Tools#Introduction]]</i><p>
 
 <p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updates]]</i><p>
 
