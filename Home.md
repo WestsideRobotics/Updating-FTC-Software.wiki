@@ -45,12 +45,17 @@ That's all for now!  You will use these files later, when updating various FTC d
 
 ## Links to Updates
 
-- Driver Station: [**DS app**]()
-- Robot Controller: [**RC app**]()
-- REV Control Hub and REV Expansion Hub [**firmware**]()
-- Operating System: [**REV Control Hub OS**]()
-- Operating System: [**REV Driver Hub OS**]()
-- [**Software tools**](): REV Hardware Client, Software Manager
+- Driver Station: [**DS app**](https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-DS-App)
+
+- Robot Controller: [**RC app**](https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-RC-App)
+
+- REV Control Hub and REV Expansion Hub [**firmware**](https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/FTC-Firmware-Updates)
+
+- Operating System: [**REV Control Hub OS**](https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Control-Hub-OS-updates)
+
+- Operating System: [**REV Driver Hub OS**](https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Driver-Hub-OS-updates)
+
+- [**Software tools**](https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-Software-Tools): REV Hardware Client, Software Manager
 
 
 <p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Updating-FTC-Software]]</i><p>
