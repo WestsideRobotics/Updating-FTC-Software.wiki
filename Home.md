@@ -49,13 +49,13 @@ That's all for now!  You will use these files later, when updating various FTC d
 
 - Robot Controller: [**RC app**](https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-RC-App)
 
-- REV Control Hub and REV Expansion Hub [**firmware**](https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/FTC-Firmware-Updates)
+- REV Control Hub and REV Expansion Hub [**firmware**](https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-FTC-Firmware)
 
-- Operating System: [**REV Control Hub OS**](https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Control-Hub-OS-updates)
+- Operating System: [**REV Control Hub OS**](https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-Control-Hub-OS)
 
-- Operating System: [**REV Driver Hub OS**](https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Driver-Hub-OS-updates)
+- Operating System: [**REV Driver Hub OS**](https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-Driver-Hub-OS)
 
-- [**Software tools**](https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-Software-Tools): REV Hardware Client, Software Manager
+- [**Software tools**](https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-FTC-Software-Tools): REV Hardware Client, Software Manager
 
 
 <p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Updating-FTC-Software]]</i><p>
