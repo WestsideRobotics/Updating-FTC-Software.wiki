@@ -6,7 +6,7 @@ Here's a summary of 2 methods for updating the Driver Hub OS:
 1. REV Hardware Client (RHC)
 2. Software Manager on Driver Hub
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-the-Driver-Hub-OS/wiki#Introduction]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-Driver-Hub-OS#Introduction]]</i><p>
 
 <p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updates]]</i><p>
 
@@ -22,7 +22,7 @@ Confirm the Latest Version in the drop-down menu, if any.  Then click the blue r
 
 Done!  The Driver Hub's OS is now updated.
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-the-Driver-Hub-OS/wiki#Introduction]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-Driver-Hub-OS#Introduction]]</i><p>
 
 <p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updates]]</i><p>
 
@@ -42,7 +42,7 @@ The REV Driver Hub has a built-in app called the Software Manager, which can aut
 
 4. When all is complete, "Forget" the Wi-Fi network used for internet access.  Now the Driver Hub is ready for regular FTC use.
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-the-Driver-Hub-OS/wiki#Introduction]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-Driver-Hub-OS#Introduction]]</i><p>
 
 <p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updates]]</i><p>
 
