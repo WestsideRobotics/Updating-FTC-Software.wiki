@@ -16,7 +16,7 @@ Here are 2 methods to update the DS app on a DS phone:
 
 <p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-the-DS-App/wiki#Introduction]]</i><p>
 
-<p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updates]]</i><p>
+<p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updating-Instructions]]</i><p>
 
 ## Method 1 - REV Hardware Client (RHC)
 
@@ -44,7 +44,7 @@ You may now unplug the DS phone from the computer, and close the RHC app.  The u
 
 <p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-the-DS-App/wiki#Introduction]]</i><p>
 
-<p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updates]]</i><p>
+<p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updating-Instructions]]</i><p>
 
 ## Method 2 - Side-load
 
@@ -82,7 +82,7 @@ Done!  The updated DS app is now ready to use.
 
 <p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-the-DS-App/wiki#Introduction]]</i><p>
 
-<p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updates]]</i><p>
+<p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updating-Instructions]]</i><p>
 
 ## Driver Station (DS) app on REV Driver Hub
 
@@ -95,7 +95,7 @@ The first two methods are exactly the same as above, for updating on a DS phone.
 
 <p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-the-DS-App/wiki#Introduction]]</i><p>
 
-<p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updates]]</i><p>
+<p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updating-Instructions]]</i><p>
 
 ## Method 1 - REV Hardware Client (RHC)
 
