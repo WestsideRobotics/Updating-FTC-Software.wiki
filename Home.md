@@ -7,11 +7,11 @@ This tutorial shows how to update FTC software:
 - **Operating Systems** for REV Control Hub and REV Driver Hub
 - **Software tools** (REV Hardware Client, Software Manager)
 
-Links are provided below, but **first**, Windows users should install the REV Hardware Client (RHC).   If your desktop or laptop computer is not running Windows, scroll down to the update links, far below.
+Links are provided below, but **first**, Windows users should install the **REV Hardware Client** (RHC).   If your desktop or laptop computer is not running Windows, scroll down to the [**update links**](https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updating-Instructions), far below.
 
 ## REV Hardware Client (RHC)
 
-This is a desktop app, or software tool, that simplifies the updates listed above.  Preparation here, will save time at the update links below.
+This is a desktop app, or software tool, that simplifies the updates listed above.  Prepare here, and save time at the update links below.
 
 To install, use the following steps on a **64-bit** PC or laptop running Windows 7 or newer.  Apple/Mac users should skip this step.
 
@@ -43,13 +43,13 @@ That's all for now!  You will use these files later, when updating various FTC d
 
 <i>Full info about the RHC is [**here**](https://docs.revrobotics.com/rev-hardware-client/) at REV Robotics' excellent documentation site.</i>
 
-## Links to Updates
+## Links to Updating Instructions
 
 - Driver Station: [**DS app**](https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-DS-App)
 
 - Robot Controller: [**RC app**](https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-RC-App)
 
-- REV Control Hub and REV Expansion Hub [**firmware**](https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-FTC-Firmware)
+- REV Control Hub and REV Expansion Hub [**firmware**](https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-Hub-Firmware)
 
 - Operating System: [**REV Control Hub OS**](https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-Control-Hub-OS)
 
