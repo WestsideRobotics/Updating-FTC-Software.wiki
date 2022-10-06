@@ -8,7 +8,7 @@ Here's a summary of 2 methods for updating the Control Hub OS:
 1. REV Hardware Client (RHC)
 2. Manage page on computer
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Control-Hub-OS-updates/wiki#Introduction]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-Control-Hub-OS#Introduction]]</i><p>
 
 <p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updates]]</i><p>
 
@@ -26,7 +26,7 @@ Confirm the Latest Version in the drop-down menu, then click the blue "Update" r
 
 Done!  The Control Hub's OS is now updated.
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Control-Hub-OS-updates/wiki#Introduction]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-Control-Hub-OS#Introduction]]</i><p>
 
 <p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updates]]</i><p>
 
@@ -46,7 +46,7 @@ Done!  The Control Hub's OS is now updated.
 
 That's it!  The Control Hub's OS is now updated.
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Control-Hub-OS-updates/wiki#Introduction]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-Control-Hub-OS#Introduction]]</i><p>
 
 <p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updates]]</i><p>
 
