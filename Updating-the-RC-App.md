@@ -1,4 +1,4 @@
-## Introduction
+## Introduction - Updating the RC App
 
 This page shows how to update the FTC Robot Controller (RC) app on these devices:
 
@@ -6,7 +6,11 @@ This page shows how to update the FTC Robot Controller (RC) app on these devices
 
 - REV Control Hub
 
+For other FTC updates, click sidebar links at the right side of this page.
+
 **Android Studio** teams should **not** use these steps to update the RC app.  Instead, the RC app is built and deployed from Android Studio -- a process not covered in this tutorial.
+
+## Robot Controller (RC) app on Android phone
 
 Here are 2 methods to update the RC app on a Robot Controller (RC) phone:
 
@@ -16,15 +20,13 @@ Here are 2 methods to update the RC app on a Robot Controller (RC) phone:
 
 <i>The Manage page, under Program and Manage, on a computer or Driver Station device, **does not** offer updating an RC app on a connected Robot Controller phone.</i>
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-RC-App#Introduction]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-RC-App#Introduction---Updating-the-RC-App]]</i><p>
 
-<p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updates]]</i><p>
-
-## Method 1 - REV Hardware Client (RHC)
+### Method 1 - REV Hardware Client
 
 This method is the same as for updating the DS app on a DS phone.
 
-Plug the RC phone directly into the Windows computer with RHC installed and open.  Use a USB data cable, not a charge-only cable.  Make sure the "Hardware" tab is active, at top left.  The RC app on the phone does **not** need to be open.
+Plug the RC phone directly into the Windows computer with the REV Hardware Client (RHC) installed and open.  Use a USB data cable, not a charge-only cable.  Make sure the "Hardware" tab is active, at top left.  The RC app on the phone does **not** need to be open.
 
 <i>Here the computer does not need to be connected to the internet, since the required RC file was previously downloaded.</i>
 
@@ -46,11 +48,9 @@ After install, drag the RC app icon from the menu to the phone's home screen.
 
 You may now unplug the RC phone from the computer, and close the RHC app.  The updated RC app is ready to use.
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-RC-App#Introduction]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-RC-App#Introduction---Updating-the-RC-App]]</i><p>
 
-<p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updates]]</i><p>
-
-## Method 2 - Side-load
+### Method 2 - Side-load
 
 Here you will work directly with the Android Package or **APK file** to install the RC app on the Android phone.  Any computer can be used, PC or Mac, old or new.  This method is sometimes called "side-loading".
 
@@ -81,9 +81,7 @@ After install, drag the RC app icon from the app menu to the RC phone's home scr
 
 Done!  The updated RC app is now ready to use.
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-RC-App#Introduction]]</i><p>
-
-<p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updates]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-RC-App#Introduction---Updating-the-RC-App]]</i><p>
 
 ## Robot Controller (RC) app on REV Control Hub
 
@@ -97,13 +95,15 @@ Here are 3 methods to update the RC app on a REV Control Hub:
 
 "Side loading" is not described here for the Control Hub, which requires a cumbersome procedure with extra equipment.
 
-The first method is exactly the same as above, for updating the RC app on an RC phone.  Use a USB data cable to connect the REV Control Hub's USB-C port to the Windows computer.
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-RC-App#Introduction---Updating-the-RC-App]]</i><p>
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-RC-App#Introduction]]</i><p>
+### Method 1 - REV Hardware Client
 
-<p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updates]]</i><p>
+To update the RC app on a REV Control Hub using the REV Hardware Client (RHC), follow the [**same steps as above**](https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-RC-App#Method-1---REV-Hardware-Client) for updating the RC app on an RC phone.  Use a USB data cable to connect the REV Control Hub's USB-C port to the Windows computer.
 
-## Method 2 - Manage page on computer
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-RC-App#Introduction---Updating-the-RC-App]]</i><p>
+
+### Method 2 - Manage page on computer
 
 This method assumes you have already downloaded the RC APK file from the FTC github repo to the laptop.  See those instructions above.
 
@@ -123,11 +123,9 @@ The software will replace the existing RC app with your new updated RC app.  The
 
 When the completion message appears, the updated RC app is ready to use.
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-RC-App#Introduction]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-RC-App#Introduction---Updating-the-RC-App]]</i><p>
 
-<p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updates]]</i><p>
-
-## Method 3 - Manage page on DS phone or Driver Hub
+### Method 3 - Manage page on DS phone or Driver Hub
 
 This method can be used if your computer is unavailable or unable to connect via Wi-Fi to the Control Hub.  For example, your desktop computer might have only a wired (Ethernet) network port, lacking Wi-Fi.
 
@@ -153,9 +151,7 @@ The software will replace the existing RC app with your new updated RC app.  The
 
 When the completion message appears, the updated RC app is ready to use.
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-RC-App#Introduction]]</i><p>
-
-<p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updates]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-RC-App#Introduction---Updating-the-RC-App]]</i><p>
 
 <i>Questions, comments and corrections to westsiderobotics@verizon.net</i>
 
