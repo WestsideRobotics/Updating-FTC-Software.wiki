@@ -1,5 +1,5 @@
 
-## Introduction
+## Introduction - Updating Hub Firmware
 
 Firmware is low-level software that controls a device's circuit boards, or electronic **hardware**.  This must sometimes be updated on the REV Expansion Hub, including the one contained inside a REV Control Hub.
 
@@ -10,9 +10,9 @@ Here are 5 methods:
 4. Manage page on computer
 5. Manage page on Driver Station device (DS phone or Driver Hub)
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-Hub-Firmware#Introduction]]</i><p>
+For other FTC updates, click sidebar links at the right side of this page.
 
-<p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updates]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-Hub-Firmware#Introduction---Updating-Hub-Firmware]]</i><p>
 
 ## Method 1 - REV Hardware Client (RHC) - Windows computers only
 
@@ -34,9 +34,7 @@ Confirm the Latest Version in the drop-down menu, then click the blue "Re-instal
 
 Done!  The Hub's firmware is now updated.
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-Hub-Firmware#Introduction]]</i><p>
-
-<p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updates]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-Hub-Firmware#Introduction---Updating-Hub-Firmware]]</i><p>
 
 ## Method 2 - Driver Station app
 
@@ -58,9 +56,7 @@ Then return to this list of available firmware.
 
 That's it!  The Hub's firmware is now updated.
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-Hub-Firmware#Introduction]]</i><p>
-
-<p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updates]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-Hub-Firmware#Introduction---Updating-Hub-Firmware]]</i><p>
 
 ## Method 3 - Robot Controller (RC) app - on RC phone
 
@@ -70,9 +66,7 @@ This method is **exactly the same** as Method #2 immediately above, since the DS
 
 Again, the Expansion Hub must be plugged **directly** into an RC phone, with no intermediate (primary) Expansion Hub.  After updating you can return that Hub to its secondary position, if needed.
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-Hub-Firmware#Introduction]]</i><p>
-
-<p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updates]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-Hub-Firmware#Introduction---Updating-Hub-Firmware]]</i><p>
 
 ## Method 4 - Manage page on computer
 
@@ -92,9 +86,7 @@ Then return to this list of available firmware.
 
 That's it!  The Hub's firmware is now updated.
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-Hub-Firmware#Introduction]]</i><p>
-
-<p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updates]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-Hub-Firmware#Introduction---Updating-Hub-Firmware]]</i><p>
 
 ## Method 5 - Manage page on Driver Station device - DS phone or Driver Hub
 
@@ -118,9 +110,7 @@ Then return to this list of available firmware.
 
 That's it!  The Hub's firmware is now updated.
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-Hub-Firmware#Introduction]]</i><p>
-
-<p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updates]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-Hub-Firmware#Introduction---Updating-Hub-Firmware]]</i><p>
 
 <i>Questions, comments and corrections to westsiderobotics@verizon.net</i>
 
