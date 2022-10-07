@@ -6,6 +6,8 @@ This page shows how to update the FTC Driver Station (DS) app on these devices:
 
 - REV Driver Hub
 
+For other FTC updates, click sidebar links at the right side of this page.
+
 ## Driver Station (DS) app on Android phone
 
 Here are 2 methods to update the DS app on a DS phone:
