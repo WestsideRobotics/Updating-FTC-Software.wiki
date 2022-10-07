@@ -1,4 +1,4 @@
-## Introduction
+## Introduction - Updating the Control Hub OS
 
 An Operating System (OS) is software that supports a computer's basic functions, such as scheduling tasks, executing applications, and controlling peripherals.  This must sometimes be updated on the REV Control Hub.
 
@@ -8,9 +8,9 @@ Here's a summary of 2 methods for updating the Control Hub OS:
 1. REV Hardware Client (RHC)
 2. Manage page on computer
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-Control-Hub-OS#Introduction]]</i><p>
+For other FTC updates, click sidebar links at the right side of this page.
 
-<p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updates]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-Control-Hub-OS#Introduction---Updating-the-Control-Hub-OS]]</i><p>
 
 ## Method 1 - REV Hardware Client (RHC) - Windows computers only
 
@@ -26,9 +26,7 @@ Confirm the Latest Version in the drop-down menu, then click the blue "Update" r
 
 Done!  The Control Hub's OS is now updated.
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-Control-Hub-OS#Introduction]]</i><p>
-
-<p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updates]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-Control-Hub-OS#Introduction---Updating-the-Control-Hub-OS]]</i><p>
 
 ## Method 2 - Manage page on computer
 
@@ -46,9 +44,7 @@ Done!  The Control Hub's OS is now updated.
 
 That's it!  The Control Hub's OS is now updated.
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-Control-Hub-OS#Introduction]]</i><p>
-
-<p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updates]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-Control-Hub-OS#Introduction---Updating-the-Control-Hub-OS]]</i><p>
 
 <i>Questions, comments and corrections to westsiderobotics@verizon.net</i>
 
