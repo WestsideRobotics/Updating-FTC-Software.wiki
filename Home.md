@@ -11,6 +11,8 @@ Links are provided at the sidebar (right side of this page) and further below, b
 
 If your desktop or laptop computer is **not running Windows**, see the sidebar or scroll down to the [**update links**](https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updating-Instructions).
 
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Updating-FTC-Software]]</i><p>
+
 ## REV Hardware Client (RHC)
 
 This is a desktop app, or software tool, that simplifies the updates listed above.  Prepare here, and save time at the update links below.
@@ -45,6 +47,8 @@ That's all for now!  You will use these files later, when updating various FTC d
 
 <i>Full info about the RHC is [**here**](https://docs.revrobotics.com/rev-hardware-client/) at REV Robotics' excellent documentation site.</i>
 
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Updating-FTC-Software]]</i><p>
+
 ## Links to Updating Instructions
 
 - Driver Station: [**DS app**](https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/1.-Updating-the-DS-App)
@@ -58,7 +62,6 @@ That's all for now!  You will use these files later, when updating various FTC d
 - Operating System: [**REV Driver Hub OS**](https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/5.-Updating-the-Driver-Hub-OS)
 
 - [**Software tools**](https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/6.-Updating-FTC-Software-Tools): REV Hardware Client, Software Manager
-
 
 <p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Updating-FTC-Software]]</i><p>
 
