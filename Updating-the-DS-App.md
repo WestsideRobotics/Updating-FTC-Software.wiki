@@ -18,7 +18,7 @@ Here are 2 methods to update the DS app on a DS phone:
 
 <p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updating-Instructions]]</i><p>
 
-## Method 1 - REV Hardware Client (RHC)
+### Method 1 - REV Hardware Client (RHC)
 
 Plug the DS phone directly into the computer with RHC installed and open.  Use a USB data cable, not a charge-only cable.  Make sure the "Hardware" tab is active, at top left.  The DS app on the phone does **not** need to be open.
 
@@ -46,7 +46,7 @@ You may now unplug the DS phone from the computer, and close the RHC app.  The u
 
 <p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updating-Instructions]]</i><p>
 
-## Method 2 - Side-load
+### Method 2 - Side-load
 
 Here you will work directly with the Android Package or **APK file** to install the DS app on the Android phone.  Any computer can be used, PC or Mac, old or new.  This method is sometimes called "side-loading".
 
@@ -97,7 +97,7 @@ The first two methods are the same as above, for updating on a DS phone.
 
 <p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updating-Instructions]]</i><p>
 
-## Method 1 - REV Hardware Client (RHC)
+### Method 1 - REV Hardware Client (RHC)
 
 Plug the REV Driver Hub directly into the Windows computer with RHC installed and open.  Use a USB-C data cable.  Make sure the "Hardware" tab is active, at top left.  The DS app on the Driver Hub does **not** need to be open.
 
@@ -125,7 +125,7 @@ You may now unplug the Driver Hub from the computer, and close the RHC app.  The
 
 <p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updates]]</i><p>
 
-## Method 2 - Side-load
+### Method 2 - Side-load
 
 Here you will work directly with the Android Package or **APK file** to install the DS app on the Driver Hub.  Any computer can be used, PC or Mac, old or new.  This method is sometimes called "side-loading".
 
@@ -163,7 +163,7 @@ Done!  The updated DS app is now ready to use.
 
 <p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updates]]</i><p>
 
-## Method 3 - Software Manager
+### Method 3 - Software Manager
 
 The REV Driver Hub has a built-in app called the Software Manager, which can automatically update the DS app (and other FTC-related software).  It requires only an internet connection.
 
