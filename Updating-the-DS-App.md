@@ -1,4 +1,4 @@
-## Introduction: Updating the DS App
+## Introduction - Updating the DS App
 
 This page shows how to update the FTC Driver Station (DS) app on these devices:
 
@@ -14,7 +14,7 @@ Here are 2 methods to update the DS app on a DS phone:
 
 2. "Side loading" with APK
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-DS-App#Introduction:-Updating-the-DS-App]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-DS-App#Introduction---Updating-the-DS-App]]</i><p>
 
 <p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updating-Instructions]]</i><p>
 
@@ -42,7 +42,7 @@ After install, drag the DS app icon from the app menu to the phone's home screen
 
 You may now unplug the DS phone from the computer, and close the RHC app.  The updated DS app is ready to use.
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-DS-App#Introduction:-Updating-the-DS-App]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-DS-App#Introduction---Updating-the-DS-App]]</i><p>
 
 <p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updating-Instructions]]</i><p>
 
@@ -80,7 +80,7 @@ After install, drag the DS app icon from the menu to the phone's home screen.
 
 Done!  The updated DS app is now ready to use.
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-DS-App#Introduction:-Updating-the-DS-App]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-DS-App#Introduction---Updating-the-DS-App]]</i><p>
 
 <p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updating-Instructions]]</i><p>
 
@@ -93,7 +93,7 @@ Here are 3 methods to update the DS app on a REV Driver Hub:
 
 The first two methods are the same as above, for updating on a DS phone.
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-DS-App#Introduction:-Updating-the-DS-App]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-DS-App#Introduction---Updating-the-DS-App]]</i><p>
 
 <p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updating-Instructions]]</i><p>
 
@@ -121,7 +121,7 @@ After install, drag the DS app icon from the app menu to the Driver Hub's home s
 
 You may now unplug the Driver Hub from the computer, and close the RHC app.  The updated DS app is ready to use.
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-DS-App#Introduction:-Updating-the-DS-App]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-DS-App#Introduction---Updating-the-DS-App]]</i><p>
 
 <p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updates]]</i><p>
 
@@ -159,7 +159,7 @@ After install, drag the DS app icon from the menu to the Driver Hub's home scree
 
 Done!  The updated DS app is now ready to use.
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-DS-App#Introduction:-Updating-the-DS-App]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-DS-App#Introduction---Updating-the-DS-App]]</i><p>
 
 <p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updates]]</i><p>
 
@@ -177,7 +177,7 @@ The REV Driver Hub has a built-in app called the Software Manager, which can aut
 
 4. When all is complete, "Forget" the Wi-Fi network used for internet access.  Now the Driver Hub is ready for regular FTC use.
 
-<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-DS-App#Introduction:-Updating-the-DS-App]]</i><p>
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-DS-App#Introduction---Updating-the-DS-App]]</i><p>
 
 <p align="right"><i>[[Return to Updating index|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updates]]</i><p>
 
