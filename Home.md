@@ -7,11 +7,15 @@ This tutorial shows how to update FTC software:
 - **Operating Systems** for REV Control Hub and REV Driver Hub
 - **Software tools** (REV Hardware Client, Software Manager)
 
-Links are provided below, but **first**, Windows users should install the REV Hardware Client (RHC).   If your desktop or laptop computer is not running Windows, scroll down to the update links, far below.
+Links are provided at the sidebar (right side of this page) and further below, but **first**, Windows users should install the **REV Hardware Client** (RHC).
+
+If your desktop or laptop computer is **not running Windows**, see the sidebar or scroll down to the [**update links**](https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Links-to-Updating-Instructions).
+
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Updating-FTC-Software]]</i><p>
 
 ## REV Hardware Client (RHC)
 
-This is a desktop app, or software tool, that simplifies the updates listed above.  Preparation here, will save time at the update links below.
+This is a desktop app, or software tool, that simplifies the updates listed above.  Prepare here, and save time at the update links below.
 
 To install, use the following steps on a **64-bit** PC or laptop running Windows 7 or newer.  Apple/Mac users should skip this step.
 
@@ -43,20 +47,21 @@ That's all for now!  You will use these files later, when updating various FTC d
 
 <i>Full info about the RHC is [**here**](https://docs.revrobotics.com/rev-hardware-client/) at REV Robotics' excellent documentation site.</i>
 
-## Links to Updates
+<p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Updating-FTC-Software]]</i><p>
 
-- Driver Station: [**DS app**](https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-DS-App)
+## Links to Updating Instructions
 
-- Robot Controller: [**RC app**](https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-RC-App)
+- Driver Station: [**DS app**](https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/1.-Updating-the-DS-App)
 
-- REV Control Hub and REV Expansion Hub [**firmware**](https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-FTC-Firmware)
+- Robot Controller: [**RC app**](https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/2.-Updating-the-RC-App)
 
-- Operating System: [**REV Control Hub OS**](https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-Control-Hub-OS)
+- REV Control Hub and REV Expansion Hub [**firmware**](https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/3.-Updating-Hub-Firmware)
 
-- Operating System: [**REV Driver Hub OS**](https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-the-Driver-Hub-OS)
+- Operating System: [**REV Control Hub OS**](https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/4.-Updating-the-Control-Hub-OS)
 
-- [**Software tools**](https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/Updating-FTC-Software-Tools): REV Hardware Client, Software Manager
+- Operating System: [**REV Driver Hub OS**](https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/5.-Updating-the-Driver-Hub-OS)
 
+- [**Software tools**](https://github.com/WestsideRobotics/Updating-FTC-Software/wiki/6.-Updating-FTC-Software-Tools): REV Hardware Client, Software Manager
 
 <p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Updating-FTC-Software]]</i><p>
 
