@@ -45,7 +45,7 @@ When complete, these 5 items will appear under the heading "Downloaded Files".
 
 That's all for now!  You will use these files later, when updating various FTC devices as described below.
 
-<i>Full info about the RHC is [**here**](https://docs.revrobotics.com/rev-hardware-client/) at REV Robotics' excellent documentation site.</i>
+<i>More info about the RHC is [here](https://docs.revrobotics.com/rev-hardware-client/) at REV Robotics' excellent documentation site.</i>
 
 <p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Updating-FTC-Software/wiki#Updating-FTC-Software]]</i><p>
 
